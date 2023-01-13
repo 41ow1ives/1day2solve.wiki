@@ -11,3 +11,5 @@
 |2023.01.11|[1699, 제곱수의 합](https://www.acmicpc.net/problem/1699)| 백준 | Silver 2 | DP, 보고 풂 |
 |2023.01.12|[1260, DFS와 BFS](https://www.acmicpc.net/problem/1260)| 백준 | Silver 2 | DFS/BFS, 보고 풂|
 |2023.01.12|[11724, 연결요소의 개수](https://www.acmicpc.net/problem/11724)| 백준 | Silver 2 | DFS |
+|2023.01.12|[명예의 전당 (1)](https://www.acmicpc.net/problem/1260)| 프로그래머스 | Lv 1 | |
+|2023.01.12|[2178, 미로 탐색](https://www.acmicpc.net/problem/2178)| 백준 | Silver 1 | BFS |
