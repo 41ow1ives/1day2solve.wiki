@@ -7,9 +7,9 @@
 |2023.01.09|[신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334)||프로그래머스|Lv1|🔵||
 |2023.01.10|[2309, 일곱 난쟁이](https://www.acmicpc.net/problem/2309)|완전탐색| 백준 ||🔵||
 |2023.01.10|[11726, 2xn 타일링](https://www.acmicpc.net/problem/11726)| DP | 백준 ||🔵||
-|2023.01.11|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|구현| 프로그래머스 | Lv 1 |🔵||
-|2023.01.11|[1699, 제곱수의 합](https://www.acmicpc.net/problem/1699)| DP | 백준 | Silver 2 | 🔴 |케이스 많이 생각 |
-|2023.01.12|[1260, DFS와 BFS](https://www.acmicpc.net/problem/1260)| DFS/BFS | 백준 | Silver 2 | 🔴 | 재귀, 큐 |
-|2023.01.12|[11724, 연결요소의 개수](https://www.acmicpc.net/problem/11724)| DFS | 백준 | Silver 2 |🔵||
-|2023.01.13|[명예의 전당 (1)](https://www.acmicpc.net/problem/1260)| | 프로그래머스 | Lv 1 | 🔵 ||
-|2023.01.13|[2178, 미로 탐색](https://www.acmicpc.net/problem/2178)| BFS | 백준 | Silver 1 | 🟡 | 모든 방향 고려, 되돌아가지 않도록 그래프 탐색 사용 |
+|2023.01.11|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|구현| 프로그래머스 | Lv1 |🔵||
+|2023.01.11|[1699, 제곱수의 합](https://www.acmicpc.net/problem/1699)| DP | 백준 | S2 | 🔴 |케이스 많이 생각 |
+|2023.01.12|[1260, DFS와 BFS](https://www.acmicpc.net/problem/1260)| DFS/BFS | 백준 | S2 | 🔴 | 재귀, 큐 |
+|2023.01.12|[11724, 연결요소의 개수](https://www.acmicpc.net/problem/11724)| DFS | 백준 | S2 |🔵||
+|2023.01.13|[명예의 전당 (1)](https://www.acmicpc.net/problem/1260)| | 프로그래머스 | Lv1 | 🔵 ||
+|2023.01.13|[2178, 미로 탐색](https://www.acmicpc.net/problem/2178)| BFS | 백준 | S1 | 🟡 | 모든 방향 고려, 되돌아가지 않도록 그래프 탐색 사용 |
