@@ -13,3 +13,5 @@
 |2023.01.12|[11724, 연결요소의 개수](https://www.acmicpc.net/problem/11724)| DFS | 백준 | S2 |🔵||
 |2023.01.13|[명예의 전당 (1)](https://www.acmicpc.net/problem/1260)| | 프로그래머스 | Lv1 | 🔵 ||
 |2023.01.13|[2178, 미로 탐색](https://www.acmicpc.net/problem/2178)| BFS | 백준 | S1 | 🟡 | 모든 방향 고려, 되돌아가지 않도록 그래프 탐색 사용 |
+|2023.01.14|[9095, 1,2,3 더하기](https://www.acmicpc.net/problem/9095)| DP | 백준 | S3 | 🔵 ||
+|2023.01.14|[2667, 단지번호붙이기](https://www.acmicpc.net/problem/2667)| DFS/BFS | 백준 | S1 | 🟡 | 그래프 처음 시작이 임의일 땐 직접 조건 생각하기 |
