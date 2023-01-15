@@ -1,5 +1,7 @@
 # 알고리즘 코딩 테스트 기록
+
 ## Week1️⃣
+
 |날짜|문제|유형|출처|난이도|비고|메모|
 |---|---|---|---|---|---|---|
 |2023.01.09|[10430, 나머지](https://www.acmicpc.net/problem/10430) || 백준 | |🔵||
@@ -15,3 +17,10 @@
 |2023.01.13|[2178, 미로 탐색](https://www.acmicpc.net/problem/2178)| BFS | 백준 | S1 | 🟡 | 모든 방향 고려, 되돌아가지 않도록 그래프 탐색 사용 |
 |2023.01.14|[9095, 1,2,3 더하기](https://www.acmicpc.net/problem/9095)| DP | 백준 | S3 | 🔵 ||
 |2023.01.14|[2667, 단지번호붙이기](https://www.acmicpc.net/problem/2667)| DFS/BFS | 백준 | S1 | 🟡 | 그래프 처음 시작이 임의일 땐 직접 조건 생각하기 |
+|2023.01.15|[더 맵게](https://school.programmers.co.kr/learn/courses/30/lessons/42626)| 힙 | 프로그래머스 | Lv2 | 🔵 ||
+|2023.01.15|[H-index](https://school.programmers.co.kr/learn/courses/30/lessons/42747)| 정렬 | 프로그래머스 | Lv2 | 🔵 ||
+
+
+
+## Week2️⃣
+
