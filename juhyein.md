@@ -1,3 +1,7 @@
+## 알고리즘 정리
+
+
+## 문제풀이
 |날짜|태그|문제|난이도|비고|
 |-|-|-|-|-|
 |20230109||[x만큼 간격이 있는 n개의 숫자](https://school.programmers.co.kr/learn/courses/30/lessons/12954)|Lv.1||
