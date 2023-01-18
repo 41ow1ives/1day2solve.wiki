@@ -10,3 +10,5 @@
 |20230110|해시|[신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334#)|Lv.1||
 |20230111|그리디|[체육복](https://school.programmers.co.kr/learn/courses/30/lessons/42862#)|Lv.1||
 |20230111|정렬|[H-index](https://school.programmers.co.kr/learn/courses/30/lessons/42747#)|Lv.2||
+|20230118||[햄버거 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/133502)|Lv.1|다시|
+|20230118|2023 KAKAO BLIND RECRUITMENT|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|Lv.1||
