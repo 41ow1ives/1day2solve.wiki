@@ -12,3 +12,5 @@
 |20230111|정렬|[H-index](https://school.programmers.co.kr/learn/courses/30/lessons/42747#)|Lv.2||
 |20230118||[햄버거 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/133502)|Lv.1|다시|
 |20230118|2023 KAKAO BLIND RECRUITMENT|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|Lv.1||
+|20230121||[삼총사](https://school.programmers.co.kr/learn/courses/30/lessons/131705)|Lv.1||
+|20230121|구현|[레벨햄버거](https://www.acmicpc.net/problem/16974)|Silver.1|다시|
