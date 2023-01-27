@@ -40,3 +40,6 @@
 |2023.01.25|[1463, 1로 만들기](https://www.acmicpc.net/problem/1463)| DP | 백준 | S3 | 🔵 | |
 |2023.01.26|[11399, ATM](https://www.acmicpc.net/problem/11399)| 그리디 | 백준 | S3 | 🔵 | |
 |2023.01.26|[1697, 숨바꼭질](https://www.acmicpc.net/problem/1697)| BFS | 백준 | S3 | 🟡 | **최소 시간**이라는 기준 하에 조건을 만족해야 하므로 하나의 경우를 계속 파고드는 DFS보다는 동일한 level에서 탐색하는 BFS가 더 효율적이기 때문에 BFS 사용함|
+|2023.01.27|[1074, Z](https://www.acmicpc.net/problem/1074)| 분할정복 | 백준 | S3 | 🔴 | 분할정복 어렵다.. |
+|2023.01.27|[7576, 토마토](https://www.acmicpc.net/problem/7576)| BFS | 백준 | G5 | 🟡 |  return 할 값이 없는 경우를 고려하자 (런타임에러) |
+
