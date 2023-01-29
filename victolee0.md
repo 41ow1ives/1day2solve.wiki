@@ -21,4 +21,6 @@
 |2023.01.26|[N과 M(3)](https://www.acmicpc.net/problem/15651)|S3|완전탐색(백트래킹)|
 |2023.01.27|[N과 M(2)](https://www.acmicpc.net/problem/15650)|S3|완전탐색(백트래킹)|
 |2023.01.27|[N과 M(4)](https://www.acmicpc.net/problem/15652)|S3|완전탐색(백트래킹)|
+|2023.01.29|[예산](https://www.acmicpc.net/problem/2512)|S3|이분탐색|
+|2023.01.29|[두 수의 합](https://www.acmicpc.net/problem/3273)|S3|이분탐색|
 
