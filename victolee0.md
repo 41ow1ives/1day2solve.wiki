@@ -23,4 +23,6 @@
 |2023.01.27|[N과 M(4)](https://www.acmicpc.net/problem/15652)|S3|완전탐색(백트래킹)|
 |2023.01.29|[예산](https://www.acmicpc.net/problem/2512)|S3|이분탐색|
 |2023.01.29|[두 수의 합](https://www.acmicpc.net/problem/3273)|S3|이분탐색|
+|2023.01.30|[평범한 배낭](https://www.acmicpc.net/problem/12865)|G5|DP|
+|2023.01.30|[트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|S3|트리|
 
