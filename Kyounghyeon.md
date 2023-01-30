@@ -45,3 +45,10 @@
 |2023.01.28|[1003, 피보나치 함수](https://www.acmicpc.net/problem/1003)| DP | 백준 | S3 | 🔵 | |
 |2023.01.28|[15650, N과 M (2)](https://www.acmicpc.net/problem/15650)| 백트래킹 | 백준 | S3 | 🔵 |  |
 
+
+## Week4️⃣
+|날짜|문제|유형|출처|난이도|체감|메모|
+|---|---|---|---|---|---|---|
+|2023.01.30|[11727, 2xn 타일 2](https://www.acmicpc.net/problem/11727)| DP | 백준 | S3 | 🔵 | |
+|2023.01.30|[1149, RGB 거리](https://www.acmicpc.net/problem/1149)| DP| 백준 | S1 | 🔴 | DP 어렵다 생각이 안 난다ㅠ |
+
