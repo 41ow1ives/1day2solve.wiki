@@ -25,4 +25,6 @@
 |2023.01.29|[두 수의 합](https://www.acmicpc.net/problem/3273)|S3|이분탐색|
 |2023.01.30|[평범한 배낭](https://www.acmicpc.net/problem/12865)|G5|DP|
 |2023.01.30|[트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|S3|트리|
+|2023.01.31|[토마토](https://www.acmicpc.net/problem/7576)|G5|그래프|
+|2023.01.31|[정수삼각형](https://www.acmicpc.net/problem/1932)|S1|DP|
 
