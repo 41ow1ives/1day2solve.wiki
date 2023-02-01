@@ -53,4 +53,5 @@
 |2023.01.30|[1149, RGB 거리](https://www.acmicpc.net/problem/1149)| DP| 백준 | S1 | 🔴 | DP 어렵다 생각이 안 난다ㅠ |
 |2023.01.31|[15654, N과 M (5)](https://www.acmicpc.net/problem/15654)| 백트래킹 | 백준 | S3 | 🔵 | |
 |2023.01.31|[1932, 정수 삼각형](https://www.acmicpc.net/problem/1932)| DP | 백준 | S1 | 🔵 |  |
-
+|2023.02.01|[9375, 패션왕 신혜빈](https://www.acmicpc.net/problem/9375)| 자료구조/해시| 백준 | S3 | 🔵 | |
+|2023.02.01|[9461, 파도반 수열](https://www.acmicpc.net/problem/9461)| DP | 백준 | S3 | 🔵 |  |
