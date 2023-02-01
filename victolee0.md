@@ -27,4 +27,6 @@
 |2023.01.30|[트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|S3|트리|
 |2023.01.31|[토마토](https://www.acmicpc.net/problem/7576)|G5|그래프|
 |2023.01.31|[정수삼각형](https://www.acmicpc.net/problem/1932)|S1|DP|
+|2023.02.01|[숨바꼭질](https://www.acmicpc.net/problem/1697)|S1|BFS|
+|2023.02.01|[최단경로](https://www.acmicpc.net/problem/1753)|G4|다익스트라|
 
