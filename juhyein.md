@@ -15,3 +15,4 @@
 |20230121||[삼총사](https://school.programmers.co.kr/learn/courses/30/lessons/131705)|Lv.1||
 |20230121|구현|[레벨햄버거](https://www.acmicpc.net/problem/16974)|Silver.1|다시|
 |20230122|해시|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|효율성 문제|
+|20230201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
