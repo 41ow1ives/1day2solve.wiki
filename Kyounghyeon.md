@@ -55,5 +55,5 @@
 |2023.01.31|[1932, 정수 삼각형](https://www.acmicpc.net/problem/1932)| DP | 백준 | S1 | 🔵 |  |
 |2023.02.01|[9375, 패션왕 신혜빈](https://www.acmicpc.net/problem/9375)| 자료구조/해시| 백준 | S3 | 🔵 | |
 |2023.02.01|[9461, 파도반 수열](https://www.acmicpc.net/problem/9461)| DP | 백준 | S3 | 🔵 |  |
-|2023.02.02|[1780, 종이의 개수](https://www.acmicpc.net/problem/1780)| 분할정복| 백준 | S3 | 🔵 | |
-|2023.02.02|[1992, 쿼드트리](https://www.acmicpc.net/problem/1992)| 분할정복| 백준 | S3 | 🟡 | 출력 방법 고민할 때 시간 많이 씀 |
+|2023.02.02|[1780, 종이의 개수](https://www.acmicpc.net/problem/1780)| 분할정복| 백준 | S2 | 🔵 | |
+|2023.02.02|[1992, 쿼드트리](https://www.acmicpc.net/problem/1992)| 분할정복| 백준 | S1 | 🟡 | 출력 방법 고민할 때 시간 많이 씀 |
