@@ -29,4 +29,6 @@
 |2023.01.31|[정수삼각형](https://www.acmicpc.net/problem/1932)|S1|DP|
 |2023.02.01|[숨바꼭질](https://www.acmicpc.net/problem/1697)|S1|BFS|
 |2023.02.01|[최단경로](https://www.acmicpc.net/problem/1753)|G4|다익스트라|
+|2023.02.03|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|G4|BFS|
+|2023.02.03|[최소 비용 구하기](https://www.acmicpc.net/problem/1916)|G5|다익스트라|
 
