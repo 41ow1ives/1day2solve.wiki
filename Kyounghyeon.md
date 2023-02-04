@@ -57,3 +57,7 @@
 |2023.02.01|[9461, 파도반 수열](https://www.acmicpc.net/problem/9461)| DP | 백준 | S3 | 🔵 |  |
 |2023.02.02|[1780, 종이의 개수](https://www.acmicpc.net/problem/1780)| 분할정복| 백준 | S2 | 🔵 | |
 |2023.02.02|[1992, 쿼드트리](https://www.acmicpc.net/problem/1992)| 분할정복| 백준 | S1 | 🟡 | 출력 방법 고민할 때 시간 많이 씀 |
+|2023.02.03|[주차 요금 계산](https://school.programmers.co.kr/learn/courses/30/lessons/92341)| 구현 | 프로그래머스 | Lv2 | 🔵 | |
+|2023.02.03|[튜플](https://school.programmers.co.kr/learn/courses/30/lessons/64065)|자료구조 | 프로그래머스 | Lv2 | 🔵 | |
+|2023.02.04|[거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302)| BFS | 프로그래머스 | Lv2 | 🟡 | BFS로 안 풀어도 됨, 시간 많이 씀 |
+|2023.02.04|[2579, 계단 오르기](https://www.acmicpc.net/problem/2579)| DP | 백준 | S3 | 🔵 | |
