@@ -1,5 +1,6 @@
 ## 알고리즘 정리
-#### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)
+#### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)   
+#### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
 
 ## 문제풀이
 |날짜|태그|문제|난이도|비고|
