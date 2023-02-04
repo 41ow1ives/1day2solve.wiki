@@ -31,4 +31,5 @@
 |2023.02.01|[최단경로](https://www.acmicpc.net/problem/1753)|G4|다익스트라|
 |2023.02.03|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|G4|BFS|
 |2023.02.03|[최소 비용 구하기](https://www.acmicpc.net/problem/1916)|G5|다익스트라|
-
+|2023.02.05|[디스크 컨트롤러](https://school.programmers.co.kr/learn/courses/30/lessons/42627)|Lv.3|Heap|
+|2023.02.05|[구간 합 구하기 5](https://www.acmicpc.net/problem/11660)|S1|누적합, DP, itertools.accumulate|
