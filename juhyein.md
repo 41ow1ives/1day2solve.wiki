@@ -17,4 +17,5 @@
 |20230121|구현|[레벨햄버거](https://www.acmicpc.net/problem/16974)|Silver.1|다시|
 |20230122|해시|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|효율성 문제|
 |20230201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
-|20230201|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
+|20230204|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
+|20230205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
