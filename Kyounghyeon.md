@@ -61,3 +61,9 @@
 |2023.02.03|[튜플](https://school.programmers.co.kr/learn/courses/30/lessons/64065)|자료구조 | 프로그래머스 | Lv2 | 🔵 | |
 |2023.02.04|[거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302)| BFS | 프로그래머스 | Lv2 | 🟡 | BFS로 안 풀어도 됨, 시간 많이 씀 |
 |2023.02.04|[2579, 계단 오르기](https://www.acmicpc.net/problem/2579)| DP | 백준 | S3 | 🔵 | |
+
+## Week5️⃣
+|날짜|문제|유형|출처|난이도|체감|메모|
+|---|---|---|---|---|---|---|
+|2023.02.04|[7662, 이중 우선순위 큐](https://www.acmicpc.net/problem/7662)| 힙 | 백준 | G4 | 🔴 | 최대/최소힙의 동기화 -> 그래프에서 visited같은 indicator 만들기 / `heapq.nlargest()` 시간복잡도 O(n)|
+|2023.02.04|[11729, 최대 힙](https://www.acmicpc.net/problem/11729)| 힙 | 백준 | S2 | 🔵 | |
