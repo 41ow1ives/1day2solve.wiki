@@ -65,5 +65,7 @@
 ## Week5️⃣
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
-|2023.02.04|[7662, 이중 우선순위 큐](https://www.acmicpc.net/problem/7662)| 힙 | 백준 | G4 | 🔴 | 최대/최소힙의 동기화 -> 그래프에서 visited같은 indicator 만들기 / `heapq.nlargest()` 시간복잡도 O(n)|
-|2023.02.04|[11729, 최대 힙](https://www.acmicpc.net/problem/11729)| 힙 | 백준 | S2 | 🔵 | |
+|2023.02.06|[7662, 이중 우선순위 큐](https://www.acmicpc.net/problem/7662)| 힙 | 백준 | G4 | 🔴 | 최대/최소힙의 동기화 -> 그래프에서 visited같은 indicator 만들기 / `heapq.nlargest()` 시간복잡도 O(n)|
+|2023.02.06|[11729, 최대 힙](https://www.acmicpc.net/problem/11729)| 힙 | 백준 | S2 | 🔵 | |
+|2023.02.07|[9465, 스티커](https://www.acmicpc.net/problem/9465)| DP | 백준 | G5 | 🟡 | |
+|2023.02.07|[12865, 평범한 배낭](https://www.acmicpc.net/problem/12865)| DP | 백준 | S2 | 🟡 | |
