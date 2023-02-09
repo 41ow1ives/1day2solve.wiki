@@ -33,3 +33,6 @@
 |2023.02.03|[최소 비용 구하기](https://www.acmicpc.net/problem/1916)|G5|다익스트라|
 |2023.02.04|[디스크 컨트롤러](https://school.programmers.co.kr/learn/courses/30/lessons/42627)|Lv.3|Heap|
 |2023.02.04|[구간 합 구하기 5](https://www.acmicpc.net/problem/11660)|S1|누적합, DP, itertools.accumulate|
+|2023.02.09|[트리 순회](https://www.acmicpc.net/problem/1991)|S1|트리|
+|2023.02.09|[기타 레슨](https://www.acmicpc.net/problem/2343)|S1|이분탐색 / 초기 값 설정 중요|
+
