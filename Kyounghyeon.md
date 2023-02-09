@@ -70,4 +70,8 @@
 |2023.02.07|[9465, 스티커](https://www.acmicpc.net/problem/9465)| DP | 백준 | S1 | 🟡 | |
 |2023.02.07|[12865, 평범한 배낭](https://www.acmicpc.net/problem/12865)| DP | 백준 | G5 | 🟡 | 거스름돈 문제처럼 풀 수 있음, but 거스름돈은 여러번 사용 가능하지만 짐은 1개만 사용.|
 |2023.02.08|[1991, 트리 순회](https://www.acmicpc.net/problem/1991)| 트리 | 백준 | S1 | 🔵 | 트리 만들 때 dict 유용 |
-|2023.02.08|[2263, 트리의 순회](https://www.acmicpc.net/problem/2263)| 트리, 분할정복, 재귀 | 백준 | G2 | 🔴 | 알 것 같은데도 자꾸 에러난다.. 내일 다시|
+|2023.02.08|[2263, 트리의 순회](https://www.acmicpc.net/problem/2263)| 트리, 분할정복, 재귀 | 백준 | G2 | 🔴 | 풀었다! |
+|2023.02.09|[15649, N과 M (1)](https://www.acmicpc.net/problem/15649)| 백트래킹 | 백준 | S3 | 🔵 |  |
+|2023.02.09|[15650, N과 M (2)](https://www.acmicpc.net/problem/15650)| 백트래킹 | 백준 | S3 | 🟡 | 백트래킹으로 다시 풂 |
+|2023.02.09|[15651, N과 M (3)](https://www.acmicpc.net/problem/15651)| 백트래킹 | 백준 | S3 | 🔵 |  |
+|2023.02.09|[15652, N과 M (4)](https://www.acmicpc.net/problem/15652)| 백트래킹 | 백준 | S3 | 🔵 |  |
