@@ -22,4 +22,6 @@
 |20230205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
 #### DFS/BFS
 |날짜|문제|난이도|비고|
-|---------|-----|---|---------------------|
+|-|-|-|-|
+|2023.02.23|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
+|2023.02.23|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1||
