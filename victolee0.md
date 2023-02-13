@@ -35,4 +35,6 @@
 |2023.02.04|[구간 합 구하기 5](https://www.acmicpc.net/problem/11660)|S1|누적합, DP, itertools.accumulate|
 |2023.02.09|[트리 순회](https://www.acmicpc.net/problem/1991)|S1|트리|
 |2023.02.09|[기타 레슨](https://www.acmicpc.net/problem/2343)|S1|이분탐색 / 초기 값 설정 중요|
+|2023.02.13|[알파벳](https://www.acmicpc.net/problem/1987)|G4|완전탐색(백트래킹) / 그래프|
+|2023.02.13|[최소 스패닝 트리](https://www.acmicpc.net/problem/1197)|G4|트리 / MST|
 
