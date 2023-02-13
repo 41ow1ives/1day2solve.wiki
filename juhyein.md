@@ -24,4 +24,4 @@
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.02.23|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
-|2023.02.23|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1||
+|2023.02.23|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1|탐색 중 1인 부분은 0으로 바꿔 방문하지 않도록|
