@@ -20,8 +20,11 @@
 |20230201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
 |20230204|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
 |20230205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
+|20230214|그리디|[큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883)|Lv.2||
+|20230214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
+
 #### DFS/BFS
 |날짜|문제|난이도|비고|
 |-|-|-|-|
-|2023.02.23|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
-|2023.02.23|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1|탐색 중 1인 부분은 0으로 바꿔 방문하지 않도록|
+|2023.02.13|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
+|2023.02.13|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1|탐색 중 1인 부분은 0으로 바꿔 방문하지 않도록|
