@@ -82,3 +82,5 @@
 |---|---|---|---|---|---|---|
 |2023.02.13|[11660, 구간 합 구하기 5](https://www.acmicpc.net/problem/11660)| DP | 백준 | S1 | 🔵 |  |
 |2023.02.13|[11286, 절댓값 힙](https://www.acmicpc.net/problem/11286)| 힙 | 백준 | S1 | 🔵 | |
+|2023.02.13|[1389, 케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)| BFS | 백준 | S1 | 🔵 |  |
+|2023.02.13|[1018, 체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)| 완전탐색 | 백준 | S4 | 🟡 | |
