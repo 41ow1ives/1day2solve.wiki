@@ -37,4 +37,6 @@
 |2023.02.09|[기타 레슨](https://www.acmicpc.net/problem/2343)|S1|이분탐색 / 초기 값 설정 중요|
 |2023.02.13|[알파벳](https://www.acmicpc.net/problem/1987)|G4|완전탐색(백트래킹) / 그래프|
 |2023.02.13|[최소 스패닝 트리](https://www.acmicpc.net/problem/1197)|G4|트리 / MST|
+|2023.02.14|[집합의 표현](https://www.acmicpc.net/problem/1717)|G4|집합 / Union-Find|
+|2023.02.14|[파일 합치기](https://www.acmicpc.net/problem/11066)|G3|DP|
 
