@@ -22,7 +22,7 @@
 |20230205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
 |20230214|그리디|[큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883)|Lv.2||
 |20230214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
-
+|20230216|완전탐색|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2||
 #### DFS/BFS
 |날짜|문제|난이도|비고|
 |-|-|-|-|
