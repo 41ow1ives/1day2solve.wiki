@@ -41,4 +41,5 @@
 |2023.02.14|[파일 합치기](https://www.acmicpc.net/problem/11066)|G3|DP|
 |2023.02.15|[음악 프로그램](https://www.acmicpc.net/problem/2623)|G3|위상정렬|
 |2023.02.15|[줄어들지 않아](https://www.acmicpc.net/problem/2688)|S1|DP|
-
+|2023.02.17|[현명한 나이트](https://www.acmicpc.net/problem/18404)|S1|BFS|
+|2023.02.17|[1학년](https://www.acmicpc.net/problem/5557)|G5|DP|
