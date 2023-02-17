@@ -82,5 +82,8 @@
 |---|---|---|---|---|---|---|
 |2023.02.13|[11660, 구간 합 구하기 5](https://www.acmicpc.net/problem/11660)| DP | 백준 | S1 | 🔵 |  |
 |2023.02.13|[11286, 절댓값 힙](https://www.acmicpc.net/problem/11286)| 힙 | 백준 | S1 | 🔵 | |
-|2023.02.13|[1389, 케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)| BFS | 백준 | S1 | 🔵 |  |
-|2023.02.13|[1018, 체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)| 완전탐색 | 백준 | S4 | 🟡 | |
+|2023.02.14|[1389, 케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)| BFS | 백준 | S1 | 🔵 |  |
+|2023.02.14|[1018, 체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)| 완전탐색 | 백준 | S4 | 🟡 | |
+|2023.02.16|[16928, 뱀과 사다리 게임](https://www.acmicpc.net/problem/16928)| BFS | 백준 | G5 | 🟡 |  |
+|2023.02.17|[15663, N과 M (9)](https://www.acmicpc.net/problem/15663)| 백트래킹 | 백준 | S2 | 🟡 | |
+|2023.02.17|[11725, 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)| BFS/DFS | 백준 | S2 | 🔵 |  |
