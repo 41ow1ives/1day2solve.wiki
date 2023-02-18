@@ -87,3 +87,4 @@
 |2023.02.16|[16928, 뱀과 사다리 게임](https://www.acmicpc.net/problem/16928)| BFS | 백준 | G5 | 🟡 |  |
 |2023.02.17|[15663, N과 M (9)](https://www.acmicpc.net/problem/15663)| 백트래킹 | 백준 | S2 | 🟡 | |
 |2023.02.17|[11725, 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)| BFS/DFS | 백준 | S2 | 🔵 |  |
+|2023.02.18|[5639, 이진 검색 트리](https://www.acmicpc.net/problem/5639)| 트리 | 백준 | G5 | 🔵 |  |
