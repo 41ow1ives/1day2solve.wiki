@@ -43,3 +43,5 @@
 |2023.02.15|[줄어들지 않아](https://www.acmicpc.net/problem/2688)|S1|DP|
 |2023.02.17|[현명한 나이트](https://www.acmicpc.net/problem/18404)|S1|BFS|
 |2023.02.17|[1학년](https://www.acmicpc.net/problem/5557)|G5|DP|
+|2023.02.18|[기타리스트](https://www.acmicpc.net/problem/1495)|S1|DP|
+|2023.02.18|[케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|S1|그래프|
