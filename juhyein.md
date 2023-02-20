@@ -33,3 +33,4 @@
 |2023.02.13|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
 |2023.02.13|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|Silver.1|탐색 중 1인 부분은 0으로 바꿔 방문하지 않도록|
 |2023.02.16|[특정 거리의 도시 찾기](https://www.acmicpc.net/problem/18352)|Silver.2|모든 간선의 비용이 동일할 때는 BFS|
+|2023.02.20|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|Lv.2|+,-를 그래프로 생각해서 풀기|
