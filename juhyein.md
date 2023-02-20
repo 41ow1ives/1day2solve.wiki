@@ -2,6 +2,10 @@
 #### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)   
 #### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
 #### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
+#### [문자열 검색](https://sideways-capacity-71f.notion.site/1fa6e91a59ac4de5bcfb6756e106c4c3)
+#### [정렬](https://sideways-capacity-71f.notion.site/873d4b7d5ff24cda887f0a14aacde0d4)
+
+
 
 ## 문제풀이
 |날짜|태그|문제|난이도|비고|
