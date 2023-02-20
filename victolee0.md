@@ -45,3 +45,5 @@
 |2023.02.17|[1학년](https://www.acmicpc.net/problem/5557)|G5|DP|
 |2023.02.18|[기타리스트](https://www.acmicpc.net/problem/1495)|S1|DP|
 |2023.02.18|[케빈 베이컨의 6단계 법칙](https://www.acmicpc.net/problem/1389)|S1|그래프|
+|2023.02.20|[설탕 배달](https://www.acmicpc.net/problem/2839)|S4|DP / [참고](https://www.acmicpc.net/board/view/109747)|
+|2023.02.20|[미로 탐색](https://www.acmicpc.net/problem/2178)|S1|그래프|
