@@ -88,5 +88,10 @@
 |2023.02.17|[15663, N과 M (9)](https://www.acmicpc.net/problem/15663)| 백트래킹 | 백준 | S2 | 🟡 | |
 |2023.02.17|[11725, 트리의 부모 찾기](https://www.acmicpc.net/problem/11725)| BFS/DFS | 백준 | S2 | 🔵 |  |
 |2023.02.18|[5639, 이진 검색 트리](https://www.acmicpc.net/problem/5639)| 트리 | 백준 | G5 | 🟡 | 분할은 잘 했으나,, 종료 조건을 잘 생각하지 못함 |
+
+
+## Week7️⃣
+|날짜|문제|유형|출처|난이도|체감|메모|
+|---|---|---|---|---|---|---|
 |2023.02.20|[피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946)| 완전탐색 | 프로그래머스| Lv2 | 🔵 |  |
 |2023.02.20|[메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411)| | 프로그래머스 | Lv2 | 🟡 | `Counter()` |
