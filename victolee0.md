@@ -49,4 +49,5 @@
 |2023.02.20|[미로 탐색](https://www.acmicpc.net/problem/2178)|S1|그래프|
 |2023.02.21|[트리](https://www.acmicpc.net/problem/1068)|G5|트리|
 |2023.02.21|[List Of Unique Numbers](https://www.acmicpc.net/problem/13144)|G4|투포인터 / tip:이전 결과를 이용|
-
+|2023.02.23|[좋다](https://www.acmicpc.net/problem/1253)|G4|투포인터|
+|2023.02.23|[내려가기](https://www.acmicpc.net/problem/2096)|G5|DP|
