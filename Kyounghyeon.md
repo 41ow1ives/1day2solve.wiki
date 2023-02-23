@@ -95,3 +95,7 @@
 |---|---|---|---|---|---|---|
 |2023.02.20|[피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946)| 완전탐색 | 프로그래머스| Lv2 | 🔵 |  |
 |2023.02.20|[메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411)| | 프로그래머스 | Lv2 | 🟡 | `Counter()` |
+|2023.02.21|[LCS, 9251](https://www.acmicpc.net/problem/9251)| DP | 백준 | G5 | 🟡 |  |
+|2023.02.21|[이동하기, 11048](https://www.acmicpc.net/problem/11048)| DP | 백준 | S2 | 🔵 |  |
+|2023.02.21|[영화감독 숌, 1436](https://www.acmicpc.net/problem/1436)| 완전탐색 | 백준 | S5 | 🟡 |  |
+|2023.02.21|[문자열 집합, 14425](https://www.acmicpc.net/problem/14425)| 자료구조 | 백준 | S3 | 🔵 |  |
