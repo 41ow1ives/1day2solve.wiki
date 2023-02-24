@@ -1,6 +1,6 @@
 # 알고리즘 코딩 테스트 기록
 
-## Week1️⃣
+## Week 1
 
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 
 
 
-## Week2️⃣
+## Week 2
 
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
@@ -32,7 +32,7 @@
 |2023.01.18|[2606, 바이러스](https://www.acmicpc.net/problem/2606)| DFS/BFS | 백준 | S3 | 🔵 ||
 
 
-## Week3️⃣
+## Week 3
 
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
@@ -46,7 +46,7 @@
 |2023.01.28|[15650, N과 M (2)](https://www.acmicpc.net/problem/15650)| 백트래킹 | 백준 | S3 | 🔵 |  |
 
 
-## Week4️⃣
+## Week 4
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
 |2023.01.30|[11727, 2xn 타일 2](https://www.acmicpc.net/problem/11727)| DP | 백준 | S3 | 🔵 | |
@@ -62,7 +62,7 @@
 |2023.02.04|[거리두기 확인하기](https://school.programmers.co.kr/learn/courses/30/lessons/81302)| BFS | 프로그래머스 | Lv2 | 🟡 | BFS로 안 풀어도 됨, 시간 많이 씀 |
 |2023.02.04|[2579, 계단 오르기](https://www.acmicpc.net/problem/2579)| DP | 백준 | S3 | 🔵 | |
 
-## Week5️⃣
+## Week 5
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
 |2023.02.06|[7662, 이중 우선순위 큐](https://www.acmicpc.net/problem/7662)| 힙 | 백준 | G4 | 🔴 | 최대/최소힙의 동기화 -> 그래프에서 visited같은 indicator 만들기 / `heapq.nlargest()` 시간복잡도 O(n)|
@@ -77,7 +77,7 @@
 |2023.02.09|[15652, N과 M (4)](https://www.acmicpc.net/problem/15652)| 백트래킹 | 백준 | S3 | 🔵 |  |
 
 
-## Week6️⃣
+## Week 6
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
 |2023.02.13|[11660, 구간 합 구하기 5](https://www.acmicpc.net/problem/11660)| DP | 백준 | S1 | 🔵 |  |
@@ -90,12 +90,16 @@
 |2023.02.18|[5639, 이진 검색 트리](https://www.acmicpc.net/problem/5639)| 트리 | 백준 | G5 | 🟡 | 분할은 잘 했으나,, 종료 조건을 잘 생각하지 못함 |
 
 
-## Week7️⃣
+## Week 7
 |날짜|문제|유형|출처|난이도|체감|메모|
 |---|---|---|---|---|---|---|
 |2023.02.20|[피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946)| 완전탐색 | 프로그래머스| Lv2 | 🔵 |  |
 |2023.02.20|[메뉴 리뉴얼](https://school.programmers.co.kr/learn/courses/30/lessons/72411)| | 프로그래머스 | Lv2 | 🟡 | `Counter()` |
 |2023.02.21|[LCS, 9251](https://www.acmicpc.net/problem/9251)| DP | 백준 | G5 | 🟡 |  |
 |2023.02.21|[이동하기, 11048](https://www.acmicpc.net/problem/11048)| DP | 백준 | S2 | 🔵 |  |
-|2023.02.21|[영화감독 숌, 1436](https://www.acmicpc.net/problem/1436)| 완전탐색 | 백준 | S5 | 🟡 |  |
-|2023.02.21|[문자열 집합, 14425](https://www.acmicpc.net/problem/14425)| 자료구조 | 백준 | S3 | 🔵 |  |
+|2023.02.22|[영화감독 숌, 1436](https://www.acmicpc.net/problem/1436)| 완전탐색 | 백준 | S5 | 🟡 |  |
+|2023.02.22|[문자열 집합, 14425](https://www.acmicpc.net/problem/14425)| 자료구조 | 백준 | S3 | 🔵 |  |
+|2023.02.23|[스타트와 링크, 14889](https://www.acmicpc.net/problem/14889)| 완탐/백트 | 백준 | S2 | 🔴 |  |
+|2023.02.23|[N-Queen, 9663](https://www.acmicpc.net/problem/9663)| 완탐/백트 | 백준 | G4 | 🔴 | 02/24 다시 풂 |
+|2023.02.24|[부등호, 2529](https://www.acmicpc.net/problem/2529)| 완탐/백트 | 백준 | S2 | 🔵 |  |
+|2023.02.24|[가장 긴 증가하는 부분 수열, 14425](https://www.acmicpc.net/problem/11053)| DP | 백준 | S2 | 🔵 |  |
