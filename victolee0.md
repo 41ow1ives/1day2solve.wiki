@@ -51,3 +51,5 @@
 |2023.02.21|[List Of Unique Numbers](https://www.acmicpc.net/problem/13144)|G4|투포인터 / tip:이전 결과를 이용|
 |2023.02.23|[좋다](https://www.acmicpc.net/problem/1253)|G4|투포인터|
 |2023.02.23|[내려가기](https://www.acmicpc.net/problem/2096)|G5|DP|
+|2023.02.24|[촌수계산](https://www.acmicpc.net/problem/2644)|S4|그래프|
+|2023.02.24|[결혼식](https://www.acmicpc.net/problem/5567)|S4|그래프|
