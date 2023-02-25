@@ -53,3 +53,5 @@
 |2023.02.23|[내려가기](https://www.acmicpc.net/problem/2096)|G5|DP|
 |2023.02.24|[촌수계산](https://www.acmicpc.net/problem/2644)|S4|그래프|
 |2023.02.24|[결혼식](https://www.acmicpc.net/problem/5567)|S4|그래프|
+|2023.02.25|[이진 검색 트리](https://www.acmicpc.net/problem/5639)|G5|트리|
+|2023.02.25|[트리](https://www.acmicpc.net/problem/4803)|G4|트리|
