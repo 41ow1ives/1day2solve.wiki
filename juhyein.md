@@ -28,6 +28,7 @@
 |2023.0214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
 |2023.0216|완전탐색|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2||
 |2023.02.25|그리디|[동전 0](https://www.acmicpc.net/problem/11047)|Silver.4||
+|2023.02.25|정렬|[좌표압축](https://www.acmicpc.net/problem/18870)|Silver.2|
 #### DFS/BFS
 |날짜|문제|난이도|비고|
 |-|-|-|-|
@@ -37,4 +38,4 @@
 |2023.02.20|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|Lv.2|+,-를 그래프로 생각해서 풀기|
 |2023.02.24|[유기농 배추](https://www.acmicpc.net/problem/1012)|Silver.2|m,n을 헷갈리지 말자|
 |2023.02.24|[연결 요소의 개수](https://www.acmicpc.net/problem/11724)|Silver.2|시간 초과의 원인 찾기..|
-|2023.02.25|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
+|2023.02.26|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
