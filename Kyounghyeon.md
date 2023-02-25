@@ -103,3 +103,5 @@
 |2023.02.23|[N-Queen, 9663](https://www.acmicpc.net/problem/9663)| 완탐/백트 | 백준 | G4 | 🔴 | 02/24 다시 풂 |
 |2023.02.24|[부등호, 2529](https://www.acmicpc.net/problem/2529)| 완탐/백트 | 백준 | S2 | 🔵 |  |
 |2023.02.24|[가장 긴 증가하는 부분 수열, 14425](https://www.acmicpc.net/problem/11053)| DP | 백준 | S2 | 🔵 |  |
+|2023.02.25|[적록색약, 10026](https://www.acmicpc.net/problem/10026)| 그래프 | 백준 | G5 | 🔵 |  |
+|2023.02.25|[토마토, 7569](https://www.acmicpc.net/problem/7569)| 그래프 | 백준 | G5 | 🔵 |  |
