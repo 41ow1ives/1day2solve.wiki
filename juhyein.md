@@ -10,23 +10,24 @@
 ## 문제풀이
 |날짜|태그|문제|난이도|비고|
 |-|-|-|-|-|
-|20230109||[x만큼 간격이 있는 n개의 숫자](https://school.programmers.co.kr/learn/courses/30/lessons/12954)|Lv.1||
-|20230109||[최댓값과 최솟값](https://school.programmers.co.kr/learn/courses/30/lessons/12939)|Lv.2||
-|20230110||[숫자 문자열과 영단어](https://school.programmers.co.kr/learn/courses/30/lessons/81301)|Lv.1||
-|20230110|해시|[신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334#)|Lv.1||
-|20230111|그리디|[체육복](https://school.programmers.co.kr/learn/courses/30/lessons/42862#)|Lv.1||
-|20230111|정렬|[H-index](https://school.programmers.co.kr/learn/courses/30/lessons/42747#)|Lv.2||
-|20230118||[햄버거 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/133502)|Lv.1|다시|
-|20230118|2023 KAKAO BLIND RECRUITMENT|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|Lv.1||
-|20230121||[삼총사](https://school.programmers.co.kr/learn/courses/30/lessons/131705)|Lv.1||
-|20230121|구현|[레벨햄버거](https://www.acmicpc.net/problem/16974)|Silver.1|다시|
-|20230122|해시|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|효율성 문제|
-|20230201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
-|20230204|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
-|20230205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
-|20230214|그리디|[큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883)|Lv.2||
-|20230214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
-|20230216|완전탐색|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2||
+|2023.0109||[x만큼 간격이 있는 n개의 숫자](https://school.programmers.co.kr/learn/courses/30/lessons/12954)|Lv.1||
+|2023.0109||[최댓값과 최솟값](https://school.programmers.co.kr/learn/courses/30/lessons/12939)|Lv.2||
+|2023.0110||[숫자 문자열과 영단어](https://school.programmers.co.kr/learn/courses/30/lessons/81301)|Lv.1||
+|2023.0110|해시|[신고 결과 받기](https://school.programmers.co.kr/learn/courses/30/lessons/92334#)|Lv.1||
+|2023.0111|그리디|[체육복](https://school.programmers.co.kr/learn/courses/30/lessons/42862#)|Lv.1||
+|2023.0111|정렬|[H-index](https://school.programmers.co.kr/learn/courses/30/lessons/42747#)|Lv.2||
+|2023.0118||[햄버거 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/133502)|Lv.1|다시|
+|2023.0118|2023 KAKAO BLIND RECRUITMENT|[개인정보 수집 유효기간](https://school.programmers.co.kr/learn/courses/30/lessons/150370)|Lv.1||
+|2023.0121||[삼총사](https://school.programmers.co.kr/learn/courses/30/lessons/131705)|Lv.1||
+|2023.0121|구현|[레벨햄버거](https://www.acmicpc.net/problem/16974)|Silver.1|다시|
+|2023.0122|해시|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|효율성 문제|
+|2023.0201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
+|2023.0204|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
+|2023.0205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
+|2023.0214|그리디|[큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883)|Lv.2||
+|2023.0214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
+|2023.0216|완전탐색|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2||
+|2023.02.25|그리디|[동전 0](https://www.acmicpc.net/problem/11047)|Silver.4||
 #### DFS/BFS
 |날짜|문제|난이도|비고|
 |-|-|-|-|
@@ -36,3 +37,4 @@
 |2023.02.20|[타겟 넘버](https://school.programmers.co.kr/learn/courses/30/lessons/43165)|Lv.2|+,-를 그래프로 생각해서 풀기|
 |2023.02.24|[유기농 배추](https://www.acmicpc.net/problem/1012)|Silver.2|m,n을 헷갈리지 말자|
 |2023.02.24|[연결 요소의 개수](https://www.acmicpc.net/problem/11724)|Silver.2|시간 초과의 원인 찾기..|
+|2023.02.25|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
