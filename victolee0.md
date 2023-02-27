@@ -55,3 +55,5 @@
 |2023.02.24|[결혼식](https://www.acmicpc.net/problem/5567)|S4|그래프|
 |2023.02.25|[이진 검색 트리](https://www.acmicpc.net/problem/5639)|G5|트리|
 |2023.02.25|[트리](https://www.acmicpc.net/problem/4803)|G4|트리|
+|2023.02.27|[나무 탈출](https://www.acmicpc.net/problem/15900)|S1|트리 / 리프 노드의 엣지 개수는 1이다|
+|2023.02.27|[부동산 다툼](https://www.acmicpc.net/problem/20364)|S1|트리|
