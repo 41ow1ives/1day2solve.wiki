@@ -57,3 +57,5 @@
 |2023.02.25|[트리](https://www.acmicpc.net/problem/4803)|G4|트리|
 |2023.02.27|[나무 탈출](https://www.acmicpc.net/problem/15900)|S1|트리 / 리프 노드의 엣지 개수는 1이다|
 |2023.02.27|[부동산 다툼](https://www.acmicpc.net/problem/20364)|S1|트리|
+|2023.02.28|[가장 가까운 공통 조상](https://www.acmicpc.net/problem/15900)|S4|트리|
+|2023.02.28|[노드 사이의 거리](https://www.acmicpc.net/problem/20364)|S5|트리|
