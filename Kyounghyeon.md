@@ -115,3 +115,5 @@
 |2023.02.27|[경로 찾기, 11403](https://www.acmicpc.net/problem/11403)| 그래프 | 백준 | S1 | 🔵 |  |
 |2023.02.27|[안전 구역, 2486](https://www.acmicpc.net/problem/2486)| 그래프 | 백준 | S1 | 🔵 |  |
 |2023.02.28|[최소 스패닝 트리, 1197](https://www.acmicpc.net/problem/1197)| 그래프 | 백준 | G4 | 🔴 | [정리]() |
+|2023.03.03|[수들의 합 2, 2003](https://www.acmicpc.net/problem/2003)| 투포인터 | 백준 | S4 | 🔵 | 
+|2023.03.03|[부분합, 1806](https://www.acmicpc.net/problem/1806)| 투포인터 | 백준 | G4 | 🔵 | |
