@@ -116,4 +116,5 @@
 |2023.02.27|[안전 구역, 2486](https://www.acmicpc.net/problem/2486)| 그래프 | 백준 | S1 | 🔵 |  |
 |2023.02.28|[최소 스패닝 트리, 1197](https://www.acmicpc.net/problem/1197)| 그래프 | 백준 | G4 | 🔴 | [정리]() |
 |2023.03.03|[수들의 합 2, 2003](https://www.acmicpc.net/problem/2003)| 투포인터 | 백준 | S4 | 🔵 | 
-|2023.03.03|[부분합, 1806](https://www.acmicpc.net/problem/1806)| 투포인터 | 백준 | G4 | 🔵 | |
+|2023.03.03|[부분합, 1806](https://www.acmicpc.net/problem/1806)| 투포인터 | 백준 | G4 | 🔵 | | 
+|2023.03.04|[벽 부수고 이동하기, 2206](https://www.acmicpc.net/problem/2206)| BFS | 백준 | G3 | 🟡 | 정보가 늘어나면 차원을 늘려보자 |
