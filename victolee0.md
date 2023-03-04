@@ -61,3 +61,5 @@
 |2023.02.28|[노드 사이의 거리](https://www.acmicpc.net/problem/20364)|S5|트리|
 |2023.03.01|[Strahler 순서](https://www.acmicpc.net/problem/9470)|G3|위상정렬|
 |2023.03.01|[영우는 사기꾼?](https://www.acmicpc.net/problem/14676)|G3|위상정렬|
+|2023.03.04|[1, 2, 3 더하기 5](https://www.acmicpc.net/problem/15990)|S2|위상정렬|
+|2023.03.04|[수들의 합 2](https://www.acmicpc.net/problem/2003)|S4|위상정렬|
