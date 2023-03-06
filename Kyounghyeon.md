@@ -105,7 +105,7 @@
 |2023.02.24|[가장 긴 증가하는 부분 수열, 14425](https://www.acmicpc.net/problem/11053)| DP | 백준 | S2 | 🔵 |  |
 |2023.02.25|[적록색약, 10026](https://www.acmicpc.net/problem/10026)| 그래프 | 백준 | G5 | 🔵 |  |
 |2023.02.25|[토마토, 7569](https://www.acmicpc.net/problem/7569)| 그래프 | 백준 | G5 | 🔵 |  |
-|2023.02.26|[양궁대회](https://school.programmers.co.kr/learn/courses/30/lessons/92342)| 완전탐색 | 프로그래머스 | Lv2 | 🟡 |  |
+|2023.02.26|[양궁대회](https://school.programmers.co.kr/learn/courses/30/lessons/92342)| 완전탐색 | 프로그래머스 | Lv2 | 🟡 | 03/06 다시풂 |
 |2023.02.26|[이모티콘 할인행사](https://school.programmers.co.kr/learn/courses/30/lessons/150368)| 완전탐색 | 프로그래머스 | Lv2 | 🔵 |  |
 
 
