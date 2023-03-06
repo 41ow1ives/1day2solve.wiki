@@ -65,3 +65,5 @@
 |2023.03.04|[수들의 합 2](https://www.acmicpc.net/problem/2003)|S4|투포인터|
 |2023.03.05|[사촌](https://www.acmicpc.net/problem/9489)|G4|트리|
 |2023.03.05|[수열](https://www.acmicpc.net/problem/2559)|S3|투포인터|
+|2023.03.06|[용돈 관리](https://www.acmicpc.net/problem/6236)|S2|이분탐색|
+|2023.03.06|[귀여운 라이언](https://www.acmicpc.net/problem/15565)|S1|투포인터|
