@@ -126,3 +126,5 @@
 |---|---|---|---|---|---|---|
 |2023.03.06|[치킨 배달, 15686](https://www.acmicpc.net/problem/15686)| 완전탐색 | 백준 | G5 | 🔵 | | 
 |2023.03.06|[나무 자르기, 2805](https://www.acmicpc.net/problem/2805)| 이분탐색 | 백준 | S2 | 🟡 | |
+|2023.03.07|[스킬트리](https://school.programmers.co.kr/learn/courses/30/lessons/49993#fnref1)| 완전탐색 | 프로그래머스 | Lv2 | 🔵 | | 
+|2023.03.07|[두 큐 합 같게 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/118667)| 그리디 | 프로그래머스 | Lv2 | 🟡 | 최소하면 백트래킹이 먼저 생각난다.. |
