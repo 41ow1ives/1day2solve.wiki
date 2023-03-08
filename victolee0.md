@@ -69,3 +69,5 @@
 |2023.03.06|[귀여운 라이언](https://www.acmicpc.net/problem/15565)|S1|투포인터|
 |2023.03.07|[이상한 술집](https://www.acmicpc.net/problem/13702)|S3|이분탐색|
 |2023.03.07|[어두운 굴다리](https://www.acmicpc.net/problem/17266)|S4|이분탐색|
+|2023.03.08|[업무 처리](https://softeer.ai/practice/info.do?idx=1&eid=1256)|3|트리|
+|2023.03.08|[성적 평가](https://softeer.ai/practice/info.do?idx=1&eid=1309)|3|-|
