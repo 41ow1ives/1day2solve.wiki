@@ -31,6 +31,8 @@
 |2023.02.25|정렬|[좌표압축](https://www.acmicpc.net/problem/18870)|Silver.2|
 |2023.03.01|완전탐색|[피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946)|Lv.2|
 |2023.03.02|정렬|[실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889)|Lv.1|
+|2023.03.02|스택|[올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909)|Lv.2|
+
 #### DFS/BFS
 |날짜|문제|난이도|비고|
 |-|-|-|-|
