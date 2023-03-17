@@ -73,3 +73,5 @@
 |2023.03.08|[성적 평가](https://softeer.ai/practice/info.do?idx=1&eid=1309)|3|-|
 |2023.03.16|[연속합](https://www.acmicpc.net/problem/1912)|S2|dp|
 |2023.03.16|[싸움땅](https://www.codetree.ai/training-field/frequent-problems/battle-ground/description?page=3&pageSize=20&username=vbnmzx1&discussionRowsPerPage=5&discussionPage=1)|G2|구현|
+|2023.03.17|[트리와 쿼리](https://www.acmicpc.net/problem/15681)|G5|DP|
+|2023.03.17|[카드 구매](https://www.acmicpc.net/problem/11052)|S1|DP|
