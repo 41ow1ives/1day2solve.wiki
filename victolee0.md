@@ -75,3 +75,5 @@
 |2023.03.16|[싸움땅](https://www.codetree.ai/training-field/frequent-problems/battle-ground/description?page=3&pageSize=20&username=vbnmzx1&discussionRowsPerPage=5&discussionPage=1)|G2|구현|
 |2023.03.17|[트리와 쿼리](https://www.acmicpc.net/problem/15681)|G5|DP|
 |2023.03.17|[카드 구매](https://www.acmicpc.net/problem/11052)|S1|DP|
+|2023.03.18|[암호 코드](https://www.acmicpc.net/problem/2011)|G5|DP|
+|2023.03.18|[동물원](https://www.acmicpc.net/problem/1309)|S1|DP|
