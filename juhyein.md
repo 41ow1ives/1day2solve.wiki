@@ -32,6 +32,7 @@
 |2023.03.01|완전탐색|[피로도](https://school.programmers.co.kr/learn/courses/30/lessons/87946)|Lv.2|
 |2023.03.02|정렬|[실패율](https://school.programmers.co.kr/learn/courses/30/lessons/42889)|Lv.1|
 |2023.03.02|스택|[올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909)|Lv.2|
+|2023.03.19|문자열|[JadenCase 문자열 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12951)|Lv.2|
 
 #### DFS/BFS
 |날짜|문제|난이도|비고|
@@ -43,3 +44,4 @@
 |2023.02.24|[유기농 배추](https://www.acmicpc.net/problem/1012)|Silver.2|m,n을 헷갈리지 말자|
 |2023.02.24|[연결 요소의 개수](https://www.acmicpc.net/problem/11724)|Silver.2|시간 초과의 원인 찾기..|
 |2023.02.26|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
+|2023.03.19|[섬의개수](https://www.acmicpc.net/problem/4963)|Silver.2||
