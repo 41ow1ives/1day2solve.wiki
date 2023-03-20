@@ -77,3 +77,5 @@
 |2023.03.17|[카드 구매](https://www.acmicpc.net/problem/11052)|S1|DP|
 |2023.03.18|[암호 코드](https://www.acmicpc.net/problem/2011)|G5|DP|
 |2023.03.18|[동물원](https://www.acmicpc.net/problem/1309)|S1|DP|
+|2023.03.20|[회사 문화1](https://www.acmicpc.net/problem/14267)|G4|트리|
+|2023.03.20|[수 고르기](https://www.acmicpc.net/problem/2230)|G5|투포인터|
