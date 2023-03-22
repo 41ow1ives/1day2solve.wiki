@@ -46,3 +46,4 @@
 |2023.02.24|[연결 요소의 개수](https://www.acmicpc.net/problem/11724)|Silver.2|시간 초과의 원인 찾기..|
 |2023.02.26|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
 |2023.03.19|[섬의개수](https://www.acmicpc.net/problem/4963)|Silver.2||
+|2023.03.22|[미친로봇](https://www.acmicpc.net/problem/1405)|Gold.4||
