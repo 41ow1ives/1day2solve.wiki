@@ -81,3 +81,4 @@
 |2023.03.20|[수 고르기](https://www.acmicpc.net/problem/2230)|G5|투포인터|
 |2023.03.22|[게임 개발](https://www.acmicpc.net/problem/1516)|G3|위상정렬|
 |2023.03.22|[섬의 개수](https://www.acmicpc.net/problem/4963)|S2|그래프|
+|2023.03.23|[종이의 개수](https://www.acmicpc.net/problem/1780)|S2|분할정복|
