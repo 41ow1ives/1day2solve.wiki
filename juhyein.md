@@ -34,7 +34,7 @@
 |2023.03.02|스택|[올바른 괄호](https://school.programmers.co.kr/learn/courses/30/lessons/12909)|Lv.2|
 |2023.03.19|문자열|[JadenCase 문자열 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12951)|Lv.2|
 |2023.03.21|정렬|[귤 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/138476)|Lv.2|
-|2023.03.23|투포인터|[두 수의 합](https://school.programmers.co.kr/learn/courses/30/lessons/3273)|Silver.3|
+|2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
 
 #### DFS/BFS
 |날짜|문제|난이도|비고|
