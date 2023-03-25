@@ -83,3 +83,4 @@
 |2023.03.22|[섬의 개수](https://www.acmicpc.net/problem/4963)|S2|그래프|
 |2023.03.23|[종이의 개수](https://www.acmicpc.net/problem/1780)|S2|분할정복|
 |2023.03.24|[단지번호붙이기](https://www.acmicpc.net/problem/2667)|S1|그래프|
+|2023.03.25|[토마토](https://www.acmicpc.net/problem/7569)|G5|그래프|
