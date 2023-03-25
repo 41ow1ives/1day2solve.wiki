@@ -48,3 +48,6 @@
 |2023.02.26|[적록색약](https://www.acmicpc.net/problem/10026)|Gold.5||
 |2023.03.19|[섬의개수](https://www.acmicpc.net/problem/4963)|Silver.2||
 |2023.03.22|[미친로봇](https://www.acmicpc.net/problem/1405)|Gold.4||
+
+#### DP
+|2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
