@@ -1,7 +1,5 @@
 ## 알고리즘 정리
 #### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)   
-#### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
-#### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 #### [문자열 검색](https://sideways-capacity-71f.notion.site/1fa6e91a59ac4de5bcfb6756e106c4c3)
 #### [정렬](https://sideways-capacity-71f.notion.site/873d4b7d5ff24cda887f0a14aacde0d4)
 
@@ -36,7 +34,7 @@
 |2023.03.21|정렬|[귤 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/138476)|Lv.2|
 |2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
 
-#### DFS/BFS
+#### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.02.13|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
@@ -49,5 +47,7 @@
 |2023.03.19|[섬의개수](https://www.acmicpc.net/problem/4963)|Silver.2||
 |2023.03.22|[미친로봇](https://www.acmicpc.net/problem/1405)|Gold.4||
 
-#### DP
+#### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
+|날짜|문제|난이도|비고|
+|-|-|-|-|
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
