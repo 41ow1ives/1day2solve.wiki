@@ -129,3 +129,10 @@
 |2023.03.07|[스킬트리](https://school.programmers.co.kr/learn/courses/30/lessons/49993#fnref1)| 완전탐색 | 프로그래머스 | Lv2 | 🔵 | | 
 |2023.03.07|[두 큐 합 같게 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/118667)| 그리디 | 프로그래머스 | Lv2 | 🟡 | 최소하면 백트래킹이 먼저 생각난다.. |
 |2023.03.08|[순위검색](https://school.programmers.co.kr/learn/courses/30/lessons/72412)| 구현 | 프로그래머스 | Lv2 | 🔴 | 검색 효율화 -> hashmap / binary search 이용 |
+
+## Week 11
+|날짜|문제|유형|출처|난이도|체감|메모|
+|---|---|---|---|---|---|---|
+|2023.03.24|[최단 경로](https://www.acmicpc.net/problem/1753)| 다익스트라| 백준 | G4 | 🟡 | Greedy| 
+|2023.03.25|[파티](https://www.acmicpc.net/problem/1238)|다익스트라| 백준 | G3 | 🔵 | |
+|2023.03.26|[랜선 자르기, 1654](https://www.acmicpc.net/problem/1654)| 이분탐색 | 백준 | S2 | 🟡 | |
