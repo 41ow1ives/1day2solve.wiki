@@ -51,3 +51,4 @@
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
+|2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
