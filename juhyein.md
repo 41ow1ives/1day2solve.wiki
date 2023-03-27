@@ -49,8 +49,8 @@
 #### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
 |날짜|문제|난이도|비고|
 |-|-|-|-|
-|2023.02.05|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
-|2023.02.06|DP|[퇴사](https://www.acmicpc.net/problem/14501)|Silver.3|다시|
+|2023.02.05|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
+|2023.02.06|[퇴사](https://www.acmicpc.net/problem/14501)|Silver.3|다시|
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
 |2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
 |2023.03.26|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
