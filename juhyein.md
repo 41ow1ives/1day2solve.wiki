@@ -21,7 +21,6 @@
 |2023.0122|해시|[전화번호 목록](https://school.programmers.co.kr/learn/courses/30/lessons/42577)|Lv.2|효율성 문제|
 |2023.0201|이진탐색|[입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|Lv.3|다시, 탐색 범위 설정/ 탐색 기준 설정이 중요|
 |2023.0204|이진탐색|[구간나누기2](https://www.acmicpc.net/problem/13397)|Gold.4|다시,구간을 나눌 기준 값을 변경해가며 나눌 구간 찾기|
-|2023.0205|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
 |2023.0214|그리디|[큰 수 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/42883)|Lv.2||
 |2023.0214||[비밀지도](https://school.programmers.co.kr/learn/courses/30/lessons/17681)|Lv.1|비트연산, rjust활용|
 |2023.0216|완전탐색|[카펫](https://school.programmers.co.kr/learn/courses/30/lessons/42842)|Lv.2||
@@ -50,5 +49,8 @@
 #### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
 |날짜|문제|난이도|비고|
 |-|-|-|-|
+|2023.02.05|DP|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
+|2023.02.06|DP|[퇴사](https://www.acmicpc.net/problem/14501)|Silver.3|다시|
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
 |2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
+|2023.03.26|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
