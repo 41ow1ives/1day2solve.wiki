@@ -32,6 +32,7 @@
 |2023.03.19|문자열|[JadenCase 문자열 만들기](https://school.programmers.co.kr/learn/courses/30/lessons/12951)|Lv.2|
 |2023.03.21|정렬|[귤 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/138476)|Lv.2|
 |2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
+|2023.03.29|그리디|[ATM](https://www.acmicpc.net/problem/11399)|Silver.4|
 
 ### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
