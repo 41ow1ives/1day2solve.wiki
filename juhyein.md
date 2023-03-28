@@ -33,7 +33,7 @@
 |2023.03.21|정렬|[귤 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/138476)|Lv.2|
 |2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
 
-#### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
+### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.02.13|[바이러스](https://www.acmicpc.net/problem/2606)|Silver.3||
@@ -46,11 +46,12 @@
 |2023.03.19|[섬의개수](https://www.acmicpc.net/problem/4963)|Silver.2||
 |2023.03.22|[미친로봇](https://www.acmicpc.net/problem/1405)|Gold.4||
 
-#### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
+### 🧩[DP](https://www.notion.so/DP-25e307c173c149f296fdad6f32259a25)
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.02.05|[쉬운 계단 수](https://www.acmicpc.net/problem/10844)|Silver.1|작은 문제로 어떻게 나눌지|
 |2023.02.06|[퇴사](https://www.acmicpc.net/problem/14501)|Silver.3|다시|
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
 |2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
-|2023.03.26|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
+|2023.03.27|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
+|2023.03.28|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/1912)|Silver.2||
