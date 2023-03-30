@@ -87,3 +87,4 @@
 |2023.03.27|[물통](https://www.acmicpc.net/problem/2251)|G5|그래프|
 |2023.03.28|[우수 마을](https://www.acmicpc.net/problem/1949)|G2|트리 + DP|
 |2023.03.29|[탈출](https://www.acmicpc.net/problem/3055)|G4|그래프 + 시뮬레이션|
+|2023.03.30|[N과 M(9)](https://www.acmicpc.net/problem/15663)|S2|완전탐색|
