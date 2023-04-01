@@ -33,6 +33,7 @@
 |2023.03.21|정렬|[귤 고르기](https://school.programmers.co.kr/learn/courses/30/lessons/138476)|Lv.2|
 |2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
 |2023.03.29|그리디|[ATM](https://www.acmicpc.net/problem/11399)|Silver.4|
+|2023.04.01|그리디|[회의실 배정](https://www.acmicpc.net/problem/1931)|Silver.1|end저장, 빨리 끝나는 순서대로 정렬|
 
 ### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
