@@ -89,3 +89,4 @@
 |2023.03.29|[탈출](https://www.acmicpc.net/problem/3055)|G4|그래프 + 시뮬레이션|
 |2023.03.30|[N과 M(9)](https://www.acmicpc.net/problem/15663)|S2|완전탐색|
 |2023.04.01|[AC](https://www.acmicpc.net/problem/5430)|G5|구현|
+|2023.04.02|[트리의 지름](https://www.acmicpc.net/problem/1167)|G2|트리|
