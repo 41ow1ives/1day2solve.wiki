@@ -143,4 +143,4 @@
 |2023.03.27|[공주님을 구해라!](https://www.acmicpc.net/problem/17836)| BFS| 백준 | G2 | 🔵 | Greedy| 
 |2023.03.28|[문서 검색](https://www.acmicpc.net/problem/1543)|완전탐색| 백준 | S4 | 🔵 | |
 |2023.03.29|[퇴사](https://www.acmicpc.net/problem/14501)| DP | 백준 | S3 | 🟡 | |
-|2023.04.02|[](https://www.acmicpc.net/problem/1654)| 이분탐색 | 백준 | S2 | 🟡 | |
+|2023.04.02|[징검다리 건너기](https://www.acmicpc.net/problem/21317)| DP | 백준 | S1 | 🔴 | |
