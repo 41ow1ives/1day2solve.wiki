@@ -34,6 +34,7 @@
 |2023.03.23|투포인터|[두 수의 합](https://www.acmicpc.net/problem/3273)|Silver.3|
 |2023.03.29|그리디|[ATM](https://www.acmicpc.net/problem/11399)|Silver.4|
 |2023.04.01|그리디|[회의실 배정](https://www.acmicpc.net/problem/1931)|Silver.1|end저장, 빨리 끝나는 순서대로 정렬|
+|2023.04.01|그리디|[주유소](https://www.acmicpc.net/problem/13305)|Silver.3|각 지점에서 주유가능한 최적의 비용|
 
 ### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
