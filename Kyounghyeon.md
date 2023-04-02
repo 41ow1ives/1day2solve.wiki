@@ -136,3 +136,11 @@
 |2023.03.24|[최단 경로](https://www.acmicpc.net/problem/1753)| 다익스트라| 백준 | G4 | 🟡 | Greedy| 
 |2023.03.25|[파티](https://www.acmicpc.net/problem/1238)|다익스트라| 백준 | G3 | 🔵 | |
 |2023.03.26|[랜선 자르기, 1654](https://www.acmicpc.net/problem/1654)| 이분탐색 | 백준 | S2 | 🟡 | |
+
+## Week 12
+|날짜|문제|유형|출처|난이도|체감|메모|
+|---|---|---|---|---|---|---|
+|2023.03.27|[공주님을 구해라!](https://www.acmicpc.net/problem/17836)| BFS| 백준 | G2 | 🔵 | Greedy| 
+|2023.03.28|[문서 검색](https://www.acmicpc.net/problem/1543)|완전탐색| 백준 | S4 | 🔵 | |
+|2023.03.29|[퇴사](https://www.acmicpc.net/problem/14501)| DP | 백준 | S3 | 🟡 | |
+|2023.04.02|[](https://www.acmicpc.net/problem/1654)| 이분탐색 | 백준 | S2 | 🟡 | |
