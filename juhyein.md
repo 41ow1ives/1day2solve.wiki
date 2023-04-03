@@ -57,4 +57,3 @@
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
 |2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
 |2023.03.27|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
-|2023.03.28|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/1912)|Silver.2||
