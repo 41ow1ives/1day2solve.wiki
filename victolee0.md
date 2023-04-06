@@ -94,3 +94,4 @@
 |2023.04.04|[벽 부수고 이동하기](https://www.acmicpc.net/problem/2206)|G3|그래프|
 |2023.04.05|[플로이드](https://www.acmicpc.net/problem/11404)|G4|최단경로|
 |2023.04.06|[숨바꼭질 3](https://www.acmicpc.net/problem/13549)|G5|그래프 / BFS는 모든 간선의 가중치가 동일한 경우 사용할 수 있다. 이 문제에서는 가중치가 0/1이 있는데, 가중치가 0인 간선과 연결된 노드를 먼저 큐에 넣어서 해결할 수 있었다.(0-1 BFS)|
+|2023.04.06|[트리의 지름](https://www.acmicpc.net/problem/1967)|G4|트리|
