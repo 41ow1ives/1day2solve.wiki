@@ -97,3 +97,4 @@
 |2023.04.06|[트리의 지름](https://www.acmicpc.net/problem/1967)|G4|트리|
 |2023.04.08|[이차원 배열의 합](https://www.acmicpc.net/problem/2167)|S5|누적합|
 |2023.04.08|[가장 긴 증가하는 부분 수열 2](https://www.acmicpc.net/problem/12015)|G2|LIS(이분탐색)|
+|2023.04.09|[소수의 연속합](https://www.acmicpc.net/problem/1644)|G3|투포인터, 소수 판별|
