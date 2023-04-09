@@ -1,5 +1,4 @@
 ## 알고리즘 정리
-#### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)   
 #### [문자열 검색](https://sideways-capacity-71f.notion.site/1fa6e91a59ac4de5bcfb6756e106c4c3)
 #### [정렬](https://sideways-capacity-71f.notion.site/873d4b7d5ff24cda887f0a14aacde0d4)
 
@@ -58,3 +57,8 @@
 |2023.03.25|[가장 긴 증가하는 부분 수열](https://www.acmicpc.net/problem/11053)|Silver.2||
 |2023.03.26|[가장 긴 바이토닉 부분 수열](https://www.acmicpc.net/problem/11054)|Gold.4||
 |2023.03.27|[평범한 배낭](https://www.acmicpc.net/problem/12865)|Gold.5|다시! - 냅색 알고리즘|
+
+### ✌️[이진 탐색](https://www.notion.so/022a3813f9ae4840a9f9f1557e468db9)   
+|날짜|문제|난이도|비고|
+|-|-|-|-|
+|2023.04.09|[랜선 자르기](https://www.acmicpc.net/problem/1654)|Silver.2|[인덱스 설정](https://www.acmicpc.net/blog/view/109)|
