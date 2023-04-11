@@ -35,6 +35,8 @@
 |2023.04.01|그리디|[회의실 배정](https://www.acmicpc.net/problem/1931)|Silver.1|end저장, 빨리 끝나는 순서대로 정렬|
 |2023.04.01|그리디|[주유소](https://www.acmicpc.net/problem/13305)|Silver.3|각 지점에서 주유가능한 최적의 비용|
 |2023.04.05|정렬|[영단어 암기는 괴로워](https://www.acmicpc.net/problem/20920)|Silver.3||
+|2023.04.11|자료구조|[최대 힙](https://www.acmicpc.net/problem/11279)|Silver.2||
+
 
 ### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
@@ -62,3 +64,4 @@
 |날짜|문제|난이도|비고|
 |-|-|-|-|
 |2023.04.09|[랜선 자르기](https://www.acmicpc.net/problem/1654)|Silver.2|[인덱스 설정](https://www.acmicpc.net/blog/view/109)|
+|2023.04.10|[가장 긴 증가하는 부분 수열2](https://www.acmicpc.net/problem/12015)|Gold.2||
