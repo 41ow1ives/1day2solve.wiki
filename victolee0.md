@@ -98,3 +98,9 @@
 |2023.04.08|[이차원 배열의 합](https://www.acmicpc.net/problem/2167)|S5|누적합|
 |2023.04.08|[가장 긴 증가하는 부분 수열 2](https://www.acmicpc.net/problem/12015)|G2|LIS(이분탐색)|
 |2023.04.09|[소수의 연속합](https://www.acmicpc.net/problem/1644)|G3|투포인터, 소수 판별|
+|2023.04.12|[두 용액](https://www.acmicpc.net/problem/2470)|G5|투포인터|
+|2023.04.13|[나무 자르기](https://www.acmicpc.net/problem/2805)|S2|투포인터|
+|2023.04.14|[최소 회의실 개수](https://www.acmicpc.net/problem/19598)|G5|스위핑/그리디|
+|2023.04.14|[선긋기](https://www.acmicpc.net/problem/2170)|G5|스위핑|
+|2023.04.17|[외판원 순회](https://www.acmicpc.net/problem/10971)|S2|완전탐색(백트래킹)|
+|2023.04.17|[외판원 순회 2](https://www.acmicpc.net/problem/2098)|G1|DP(비트마스킹)|
