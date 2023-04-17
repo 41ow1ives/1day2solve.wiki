@@ -102,5 +102,5 @@
 |2023.04.13|[나무 자르기](https://www.acmicpc.net/problem/2805)|S2|투포인터|
 |2023.04.14|[최소 회의실 개수](https://www.acmicpc.net/problem/19598)|G5|스위핑/그리디|
 |2023.04.14|[선긋기](https://www.acmicpc.net/problem/2170)|G5|스위핑|
-|2023.04.17|[외판원 순회](https://www.acmicpc.net/problem/10971)|S2|완전탐색(백트래킹)|
-|2023.04.17|[외판원 순회 2](https://www.acmicpc.net/problem/2098)|G1|DP(비트마스킹)|
+|2023.04.17|[외판원 순회 2](https://www.acmicpc.net/problem/10971)|S2|완전탐색(백트래킹)|
+|2023.04.17|[외판원 순회](https://www.acmicpc.net/problem/2098)|G1|DP(비트마스킹)|
