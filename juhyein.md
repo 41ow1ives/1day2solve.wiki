@@ -1,6 +1,7 @@
 ## 알고리즘 정리
 #### [문자열 검색](https://sideways-capacity-71f.notion.site/1fa6e91a59ac4de5bcfb6756e106c4c3)
 #### [정렬](https://sideways-capacity-71f.notion.site/873d4b7d5ff24cda887f0a14aacde0d4)
+#### [구간합](https://www.notion.so/dong-yeon-park/30ad35dda2594e0e81df7a292684ed7c?pvs=4)
 
 
 
@@ -37,6 +38,8 @@
 |2023.04.05|정렬|[영단어 암기는 괴로워](https://www.acmicpc.net/problem/20920)|Silver.3||
 |2023.04.11|자료구조|[최대 힙](https://www.acmicpc.net/problem/11279)|Silver.2||
 |2023.04.11|트리|[트리의 부모 찾기](https://www.acmicpc.net/problem/11725)|Silver.2||
+|2023.04.11|구간합|[구간 합 구하기4](https://www.acmicpc.net/problem/11659)|Silver.3||
+|2023.04.11|구간합|[인간-컴퓨터 상호작용](https://www.acmicpc.net/problem/16139)|Silver.1||
 
 ### 🔍[DFS/BFS](https://www.notion.so/BFS-DFS-39c22ead63a347d7b2bed61b5e42e0bf)
 |날짜|문제|난이도|비고|
